@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       154,          7]
-NotebookDataLength[    509220,       9661]
-NotebookOptionsPosition[    498488,       9499]
-NotebookOutlinePosition[    499086,       9520]
-CellTagsIndexPosition[    499043,       9517]
+NotebookDataLength[    537821,      10294]
+NotebookOptionsPosition[    526853,      10130]
+NotebookOutlinePosition[    527451,      10151]
+CellTagsIndexPosition[    527408,      10148]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -80,42 +80,126 @@ s funkcijo ",
  ".\n3. Preverite, da gre premica res skozi obe to\[CHacek]ki."
 }], "Text",ExpressionUUID->"4894bacd-a505-4c2f-8576-5b94125cc708"],
 
+Cell[BoxData[
+ RowBox[{"\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+   "Po\[CHacek]istimo", " ", "predhodno", " ", "definirane", " ", "vrednosti",
+     " ", "simbolov"}], "*)"}]}]], "Input",
+ CellChangeTimes->{{4.0061810077764072`*^9, 
+  4.0061810098720913`*^9}},ExpressionUUID->"f081a942-dac8-0f4a-aa29-\
+ca7fe41291bb"],
+
 Cell[CellGroupData[{
 
 Cell[BoxData[{
- RowBox[{"Clear", "[", 
+ RowBox[{
+  RowBox[{"Clear", "[", 
+   RowBox[{
+   "premica", ",", " ", "tocki", ",", " ", "enacbi", ",", " ", "resitev"}], 
+   "]"}], "\[IndentingNewLine]", "\n", 
+  RowBox[{"(*", 
+   RowBox[{
+   "Zapi\[SHacek]emo", " ", "splo\[SHacek]no", " ", "ena\[CHacek]bo", " ", 
+    "premice"}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
   RowBox[{
-  "premica", ",", " ", "tocki", ",", " ", "enacbi", ",", " ", "resitev"}], 
-  "]"}], "\n", 
- RowBox[{
-  RowBox[{"premica", " ", "=", " ", 
-   RowBox[{"y", " ", "==", " ", 
+   RowBox[{"premica", " ", "=", " ", 
+    RowBox[{"y", " ", "==", " ", 
+     RowBox[{
+      RowBox[{"k", " ", "x"}], " ", "+", " ", "n"}]}]}], ";"}], 
+  "\[IndentingNewLine]", "\n", 
+  RowBox[{"(*", 
+   RowBox[{
     RowBox[{
-     RowBox[{"k", " ", "x"}], " ", "+", " ", "n"}]}]}], ";"}], "\n", 
- RowBox[{
-  RowBox[{"tocki", " ", "=", " ", 
-   RowBox[{"{", 
+    "Koordinate", " ", "obeh", " ", "to\[CHacek]k", " ", "zapi\[SHacek]emo", " ",
+      "kot", " ", "prepisovalna", " ", "pravila", " ", 
+     RowBox[{"(", "->", ")"}]}], ",", 
+    RowBox[{"ki", " ", "dolo\[CHacek]ajo"}], ",", 
     RowBox[{
-     RowBox[{"{", 
-      RowBox[{
-       RowBox[{"x", " ", "->", " ", 
-        RowBox[{"-", "2"}]}], ",", " ", 
-       RowBox[{"y", " ", "->", " ", "3"}]}], "}"}], ",", " ", 
-     RowBox[{"{", 
-      RowBox[{
-       RowBox[{"x", " ", "->", " ", "6"}], ",", " ", 
-       RowBox[{"y", " ", "->", " ", 
-        RowBox[{"-", "1"}]}]}], "}"}]}], "}"}]}], ";"}], "\[IndentingNewLine]", 
- RowBox[{"enacbi", " ", "=", " ", 
-  RowBox[{"premica", "/.", " ", "tocki"}]}], "\[IndentingNewLine]", 
- RowBox[{"kn", " ", "=", " ", 
-  RowBox[{"Solve", "[", 
-   RowBox[{"enacbi", ",", " ", 
+    "s", " ", "katerimi", " ", "vrednostmi", " ", "nadomestimo", " ", "x", " ",
+      "in", " ", "y"}]}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"tocki", " ", "=", " ", 
     RowBox[{"{", 
-     RowBox[{"k", " ", ",", " ", "n"}], "}"}]}], "]"}]}], "\[IndentingNewLine]", 
- RowBox[{"resitev", " ", "=", " ", 
-  RowBox[{"premica", "/.", " ", 
-   RowBox[{"First", "[", "kn", "]"}]}]}], "\[IndentingNewLine]", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"x", " ", "->", " ", 
+         RowBox[{"-", "2"}]}], ",", " ", 
+        RowBox[{"y", " ", "->", " ", "3"}]}], "}"}], ",", " ", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"x", " ", "->", " ", "6"}], ",", " ", 
+        RowBox[{"y", " ", "->", " ", 
+         RowBox[{"-", "1"}]}]}], "}"}]}], "}"}]}], ";"}], 
+  "\[IndentingNewLine]", "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{"Z", " ", "operatorjem"}], "/.", " ", 
+    RowBox[{
+    "uporabimo", " ", "prepisovalna", " ", "pravila", " ", "iz", " ", 
+     "seznama", " ", "tocki", " ", "na", " ", "ena\[CHacek]bi", " ", 
+     RowBox[{"premice", ".", "Tako"}], " ", "x", " ", "in", " ", "y", " ", 
+     "nadomestimo", " ", "s", " ", "koordinatami", " ", "posamezne", " ", 
+     "to\[CHacek]ke", " ", "in", " ", "dobimo", " ", "sistem", " ", "dveh", " ",
+      "ena\[CHacek]b"}]}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"enacbi", " ", "=", " ", 
+   RowBox[{"premica", "/.", " ", "tocki"}]}], "\[IndentingNewLine]", 
+  "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+    "S", " ", "funkcijo", " ", "Solve", " ", "re\[SHacek]imo", " ", "sistem", 
+     " ", "ena\[CHacek]b", " ", "enacbi", " ", "glede", " ", "na", " ", 
+     "neznanki", " ", "k", " ", "in", " ", "n"}], ",", 
+    RowBox[{"ki", " ", "ju", " ", "podamo", " ", "v", " ", "zavitih", " ", 
+     RowBox[{"oklepajih", ".", "Funkcija"}], " ", "vrne", " ", 
+     "re\[SHacek]itev", " ", "v", " ", "obliki", " ", "seznama", " ", 
+     "prepisovalnih", " ", "pravil"}]}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"kn", " ", "=", " ", 
+   RowBox[{"Solve", "[", 
+    RowBox[{"enacbi", ",", " ", 
+     RowBox[{"{", 
+      RowBox[{"k", " ", ",", " ", "n"}], "}"}]}], "]"}]}], 
+  "\[IndentingNewLine]", "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+    "S", " ", "funkcijo", " ", "First", " ", "odstranimo", " ", "zunanji", " ",
+      "nivo", " ", "seznama", " ", "re\[SHacek]itev", " ", "oziroma", " ", 
+     "dostopamo", " ", "do", " ", "prvega", " ", "seznama", " ", 
+     "prepisovalnih", " ", 
+     RowBox[{"pravil", ".", "Z"}], " ", "operatorjem"}], "/.", " ", 
+    RowBox[{
+    "nato", " ", "v", " ", "splo\[SHacek]ni", " ", "ena\[CHacek]bi", " ", 
+     "premice", " ", "nadomestimo", " ", "k", " ", "in", " ", "n", " ", "z", " ",
+      "izra\[CHacek]unanima", " ", "vrednostma"}]}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"resitev", " ", "=", " ", 
+   RowBox[{"premica", "/.", " ", 
+    RowBox[{"First", "[", "kn", "]"}]}]}], "\[IndentingNewLine]", 
+  "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"Z", " ", "operatorjem"}], "/.", " ", 
+     RowBox[{
+     "v", " ", "dobljeno", " ", "ena\[CHacek]bo", " ", "premice", " ", 
+      "ponovno", " ", "vstavimo", " ", "koordinate", " ", "obeh", " ", 
+      "to\[CHacek]k", " ", "iz", " ", "seznama", " ", 
+      RowBox[{"tocki", ".", "\[CapitalCHacek]e"}], " ", "dobimo", " ", 
+      RowBox[{"{", 
+       RowBox[{"True", ",", "True"}], "}"}]}]}], ",", 
+    RowBox[{
+    "obe", " ", "to\[CHacek]ki", " ", "le\[ZHacek]ita", " ", "na", " ", 
+     "premici"}], ",", 
+    RowBox[{
+    "saj", " ", "njuni", " ", "koordinati", " ", "zado\[SHacek]\[CHacek]ata", 
+     " ", "ena\[CHacek]bi", " ", "premice"}]}], "*)"}]}], "\[IndentingNewLine]", 
  RowBox[{
   RowBox[{"resitev", "/.", " ", "tocki"}], 
   " "}], "\[IndentingNewLine]"}], "Input",
@@ -124,8 +208,12 @@ Cell[BoxData[{
   4.005978300952385*^9, 4.005978333876171*^9}, {4.0059784338684464`*^9, 
   4.0059785047566624`*^9}, {4.0059785444751835`*^9, 4.00597855489497*^9}, {
   4.0059786822941933`*^9, 4.0059787585172653`*^9}, {4.005978816128727*^9, 
-  4.005978873217413*^9}},
- CellLabel->"In[1]:=",ExpressionUUID->"bd327ebd-693d-44d5-9c4a-965eb31e2cf7"],
+  4.005978873217413*^9}, {4.006181026904167*^9, 4.00618105582382*^9}, {
+  4.0061810907135315`*^9, 4.006181094703884*^9}, {4.0061811582260113`*^9, 
+  4.006181158844839*^9}, {4.006181191043873*^9, 4.006181212602783*^9}, {
+  4.006181243228527*^9, 
+  4.0061812610709324`*^9}},ExpressionUUID->"bd327ebd-693d-44d5-9c4a-\
+965eb31e2cf7"],
 
 Cell[BoxData[
  RowBox[{"{", 
@@ -222,9 +310,44 @@ Cell[TextData[{
 Cell[CellGroupData[{
 
 Cell[BoxData[{
- RowBox[{"Clear", "[", 
-  RowBox[{"a", ",", "x"}], "]"}], "\[IndentingNewLine]", 
- RowBox[{"x", " ", "=", "2"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"Clear", "[", 
+   RowBox[{"a", ",", "x"}], "]"}], "\[IndentingNewLine]", 
+  "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{"Z", " ", "operatorjem"}], "=", 
+    RowBox[{
+    "simbolu", " ", "x", " ", "priredimo", " ", "vrednost", " ", "2.", " ", 
+     "Mathematica", " ", "bo", " ", "zato", " ", "v", " ", "nadaljevanju", " ",
+      "namesto", " ", "x", " ", "samodejno", " ", "uporabila", " ", 
+     "vrednost", " ", "2"}]}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"x", " ", "=", "2"}], "\[IndentingNewLine]", "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+    "S", " ", "funkcijo", " ", "Solve", " ", "re\[SHacek]imo", " ", "podano", 
+     " ", "ena\[CHacek]bo", " ", "glede", " ", "na", " ", "parameter", " ", 
+     RowBox[{"a", ".", "Kot"}], " ", "prvi", " ", "argument", " ", "podamo", " ",
+      "ena\[CHacek]bo"}], ",", 
+    RowBox[{
+     RowBox[{
+     "v", " ", "kateri", " ", "enakost", " ", "leve", " ", "in", " ", "desne",
+       " ", "strani", " ", "zapi\[SHacek]emo", " ", "z", " ", "operatorjem"}],
+      "==", 
+     RowBox[{
+      RowBox[{".", "Kot"}], " ", "drugi", " ", "argument", " ", "podamo", " ",
+       "a"}]}], ",", 
+    RowBox[{
+    "saj", " ", "i\[SHacek]\[CHacek]emo", " ", "vrednosti", " ", "parametra", 
+     " ", "a"}], ",", 
+    RowBox[{
+     RowBox[{"pri", " ", "katerih", " ", "je", " ", "x"}], "=", 
+     RowBox[{"2", " ", "re\[SHacek]itev", " ", 
+      RowBox[{"ena\[CHacek]be", ".", "Funkcija"}], " ", "vrne", " ", 
+      "re\[SHacek]itve", " ", "v", " ", "obliki", " ", "seznama", " ", 
+      "prepisovalnih", " ", "pravil"}]}]}], "*)"}]}], "\[IndentingNewLine]", 
  RowBox[{"Solve", "[", 
   RowBox[{
    RowBox[{
@@ -243,8 +366,9 @@ Cell[BoxData[{
       RowBox[{"5", "x"}]}]]}], ",", " ", "a"}], "]"}]}], "Input",
  CellChangeTimes->{{4.0059792004357986`*^9, 4.0059792304936275`*^9}, {
   4.0059792755534477`*^9, 4.005979298042225*^9}, {4.005979374237482*^9, 
-  4.005979446361004*^9}},
- CellLabel->"In[58]:=",ExpressionUUID->"fcaa238d-578b-d542-b562-e5a28cdc97ce"],
+  4.005979446361004*^9}, {4.006181469162733*^9, 
+  4.00618149560034*^9}},ExpressionUUID->"fcaa238d-578b-d542-b562-\
+e5a28cdc97ce"],
 
 Cell[BoxData["2"], "Output",
  CellChangeTimes->{{4.005979418505499*^9, 4.0059794483745136`*^9}},
@@ -297,7 +421,34 @@ Cell[CellGroupData[{
 Cell[BoxData[{
  RowBox[{
   RowBox[{"Clear", "[", 
-   RowBox[{"a", ",", "x"}], "]"}], " "}], "\[IndentingNewLine]", 
+   RowBox[{"a", ",", "x"}], "]"}], " ", "\[IndentingNewLine]", 
+  "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+    "S", " ", "funkcijo", " ", "Solve", " ", "re\[SHacek]imo", " ", "sistem", 
+     " ", "dveh", " ", 
+     RowBox[{"ena\[CHacek]b", ".", "Kot"}], " ", "prvi", " ", "argument", " ",
+      "podamo", " ", "seznam", " ", "ena\[CHacek]b", " ", "v", " ", "zavitih",
+      " ", 
+     RowBox[{"oklepajih", ".", "Prva"}], " ", "ena\[CHacek]ba", " ", "je", " ",
+      "podana", " ", "v", " ", "navodilu"}], ",", 
+    RowBox[{"druga", " ", "pa", " ", "dolo\[CHacek]a", " ", "pogoj"}], ",", 
+    RowBox[{
+     RowBox[{
+     "da", " ", "mora", " ", "biti", " ", "x", " ", "enak", " ", "2.", " ", 
+      "Z", " ", "operatorjem"}], "==", 
+     RowBox[{
+     "zapi\[SHacek]emo", " ", "enakost", " ", "leve", " ", "in", " ", "desne",
+       " ", 
+      RowBox[{"strani", ".", "Kot"}], " ", "drugi", " ", "argument", " ", 
+      "podamo", " ", "seznam", " ", "neznank", " ", 
+      RowBox[{"{", 
+       RowBox[{"a", ",", "x"}], "}"}]}]}], ",", 
+    RowBox[{"glede", " ", "na", " ", "kateri", " ", "re\[SHacek]ujemo", " ", 
+     RowBox[{"sistem", ".", "Funkcija"}], " ", "vrne", " ", "re\[SHacek]itve",
+      " ", "v", " ", "obliki", " ", "seznamov", " ", "prepisovalnih", " ", 
+     "pravil", " ", "za", " ", "obe", " ", "neznanki"}]}], "*)"}]}], "\[IndentingNewLine]", 
  RowBox[{"Solve", "[", 
   RowBox[{
    RowBox[{"{", 
@@ -321,8 +472,9 @@ Cell[BoxData[{
      RowBox[{"x", "==", "2"}]}], "}"}], ",", 
    RowBox[{"{", 
     RowBox[{"a", ",", "x"}], "}"}]}], "]"}]}], "Input",
- CellChangeTimes->{{4.005979516681984*^9, 
-  4.00597959908654*^9}},ExpressionUUID->"e3689195-b262-1d42-9424-\
+ CellChangeTimes->{{4.005979516681984*^9, 4.00597959908654*^9}, {
+  4.0061815552425766`*^9, 
+  4.006181556063694*^9}},ExpressionUUID->"e3689195-b262-1d42-9424-\
 dcaef5ed21d1"],
 
 Cell[BoxData[
@@ -367,8 +519,65 @@ ena\[CHacek]be in jih re\[SHacek]ite s funkcijo ",
 Cell[CellGroupData[{
 
 Cell[BoxData[{
- RowBox[{"Clear", "[", 
-  RowBox[{"x", ",", "y", ",", "z"}], "]"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"Clear", "[", 
+   RowBox[{"x", ",", "y", ",", "z"}], "]"}], "\[IndentingNewLine]", 
+  "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+    "S", " ", "simbolom", " ", "x", " ", "ozna\[CHacek]imo", " ", "starost", " ",
+      "sina"}], ",", 
+    RowBox[{
+    "z", " ", "y", " ", "starost", " ", "h\[CHacek]ere", " ", "in", " ", "z", 
+     " ", "z", " ", "starost", " ", 
+     RowBox[{"matere", ".", "S"}], " ", "funkcijo", " ", "Solve", " ", 
+     "re\[SHacek]imo", " ", "sistem", " ", "treh", " ", "ena\[CHacek]b", " ", 
+     "s", " ", "tremi", " ", 
+     RowBox[{"neznankami", ".", "Kot"}], " ", "prvi", " ", "argument", " ", 
+     "podamo", " ", "seznam", " ", "ena\[CHacek]b", " ", "v", " ", "zavitih", 
+     " ", "oklepajih"}], ",", 
+    RowBox[{
+     RowBox[{
+     "pri", " ", "\[CHacek]emer", " ", "enakost", " ", "zapi\[SHacek]emo", " ",
+       "z", " ", "operatorjem"}], "==", 
+     RowBox[{
+      RowBox[{".", "\[IndentingNewLine]", "\[IndentingNewLine]", "S"}], " ", 
+      "prvo", " ", "ena\[CHacek]bo", " ", "dolo\[CHacek]imo"}]}], ",", 
+    RowBox[{
+    "da", " ", "je", " ", "sin", " ", "3", " ", "leta", " ", 
+     "starej\[SHacek]i", " ", "od", " ", 
+     RowBox[{"h\[CHacek]ere", ".", "Z"}], " ", "drugo", " ", "ena\[CHacek]bo",
+      " ", "dolo\[CHacek]imo"}], ",", 
+    RowBox[{
+    "da", " ", "je", " ", "mati", " ", "23", " ", "let", " ", 
+     "starej\[SHacek]a", " ", "od", " ", 
+     RowBox[{"sina", ".", "S"}], " ", "tretjo", " ", "ena\[CHacek]bo", " ", 
+     "dolo\[CHacek]imo", " ", "razmerje", " ", "med", " ", "njihovimi", " ", 
+     "starostmi", " ", "pred", " ", "\[SHacek]estimi", " ", 
+     RowBox[{"leti", ".", "Od"}], " ", "starosti", " ", "matere", " ", 
+     "od\[SHacek]tejemo", " ", "6"}], ",", 
+    RowBox[{
+    "od", " ", "skupne", " ", "starosti", " ", "sina", " ", "in", " ", 
+     "h\[CHacek]ere", " ", "pa", " ", "12"}], ",", 
+    RowBox[{
+    "saj", " ", "sta", " ", "bila", " ", "oba", " ", "\[SHacek]est", " ", 
+     "let", " ", 
+     RowBox[{
+     "mlaj\[SHacek]a", ".", "\[IndentingNewLine]", "\[IndentingNewLine]", 
+      "Kot"}], " ", "drugi", " ", "argument", " ", "podamo", " ", "seznam", " ",
+      "neznank", " ", 
+     RowBox[{"{", 
+      RowBox[{"x", ",", "y", ",", "z"}], "}"}]}], ",", 
+    RowBox[{
+    "glede", " ", "na", " ", "katere", " ", "re\[SHacek]ujemo", " ", "sistem",
+      " ", 
+     RowBox[{"ena\[CHacek]b", ".", "Funkcija"}], " ", "vrne", " ", 
+     "re\[SHacek]itev", " ", "v", " ", "obliki", " ", "seznama", " ", 
+     "prepisovalnih", " ", "pravil"}], ",", 
+    RowBox[{
+    "ki", " ", "dolo\[CHacek]ajo", " ", "starost", " ", "vsakega", " ", 
+     "dru\[ZHacek]inskega", " ", "\[CHacek]lana"}]}], "*)"}]}], "\[IndentingNewLine]", 
  RowBox[{"Solve", "[", 
   RowBox[{
    RowBox[{"{", 
@@ -387,8 +596,10 @@ Cell[BoxData[{
     RowBox[{"x", ",", " ", "y", ",", " ", "z"}], "}"}]}], "]"}]}], "Input",
  CellChangeTimes->{{4.0059801147078114`*^9, 4.005980208605894*^9}, {
   4.00598023874374*^9, 4.005980243151703*^9}, {4.005980280099663*^9, 
-  4.0059803198753986`*^9}, {4.0059803888042526`*^9, 4.005980401077265*^9}},
- CellLabel->"In[67]:=",ExpressionUUID->"37f0f792-58fc-e548-a5b1-0ff468c90dd1"],
+  4.0059803198753986`*^9}, {4.0059803888042526`*^9, 4.005980401077265*^9}, {
+  4.0061817021956863`*^9, 
+  4.0061817310308456`*^9}},ExpressionUUID->"37f0f792-58fc-e548-a5b1-\
+0ff468c90dd1"],
 
 Cell[BoxData[
  RowBox[{"{", 
@@ -474,26 +685,104 @@ geometrijski-objekti"],
  "."
 }], "Text",ExpressionUUID->"8804b6b8-6119-4f23-8c67-1a05f5e103e2"],
 
+Cell[BoxData[
+ RowBox[{"(*", 
+  RowBox[{
+   RowBox[{
+   "S", " ", "funkcijo", " ", "Clear", " ", "odstranimo", " ", "predhodno", " ",
+     "definirane", " ", "vrednosti", " ", "simbolov"}], ",", 
+   RowBox[{
+   "da", " ", "ne", " ", "vplivajo", " ", "na", " ", "nadaljnje", " ", 
+    "ra\[CHacek]unanje"}]}], "*)"}]], "Input",
+ CellChangeTimes->{{4.006181779100052*^9, 
+  4.006181779100052*^9}},ExpressionUUID->"1ec8278f-694c-ba41-9e6a-\
+6d7f65651fcd"],
+
 Cell[CellGroupData[{
 
 Cell[BoxData[{
- RowBox[{"Clear", "[", 
-  RowBox[{"x", ",", 
-   RowBox[{"f", "[", "x_", "]"}], ",", "nicle", ",", " ", "xi"}], "]"}], "\[IndentingNewLine]", 
  RowBox[{
-  RowBox[{"f", "[", "x_", "]"}], ":=", " ", 
+  RowBox[{"Clear", "[", 
+   RowBox[{"x", ",", 
+    RowBox[{"f", "[", "x_", "]"}], ",", "nicle", ",", " ", "xi"}], "]"}], 
+  "\[IndentingNewLine]", "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{"Definiramo", " ", "funkcijo", " ", 
+     RowBox[{"f", ".", " ", "Z"}], " ", "zapisom", " ", "x_", " ", 
+     "dolo\[CHacek]imo", " ", "vzorec", " ", "argumenta", " ", "funkcije"}], ",",
+     " ", 
+    RowBox[{
+     RowBox[{"z", " ", "operatorjem"}], ":=", 
+     RowBox[{"pa", " ", "dolo\[CHacek]imo"}]}], ",", 
+    RowBox[{
+    "da", " ", "se", " ", "vrednost", " ", "funkcije", " ", 
+     "izra\[CHacek]una", " ", "ob", " ", "vsakem", " ", "klicu", " ", "za", " ",
+      "podano", " ", "vrednost", " ", "x"}]}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
   RowBox[{
-   SuperscriptBox["x", "4"], "-", 
-   RowBox[{"5", 
-    SuperscriptBox["x", "2"]}], "+", "4"}]}], "\[IndentingNewLine]", 
- RowBox[{"nicle", " ", "=", " ", 
-  RowBox[{"Solve", "[", 
+   RowBox[{"f", "[", "x_", "]"}], ":=", " ", 
+   RowBox[{
+    SuperscriptBox["x", "4"], "-", 
+    RowBox[{"5", 
+     SuperscriptBox["x", "2"]}], "+", "4"}]}], "\[IndentingNewLine]", 
+  "\[IndentingNewLine]", 
+  RowBox[{"(*", 
    RowBox[{
     RowBox[{
-     RowBox[{"f", "[", "x", "]"}], "==", "0"}], ",", " ", "x", ",", " ", 
-    "Reals"}], "]"}]}], "\[IndentingNewLine]", 
- RowBox[{"xi", " ", "=", " ", 
-  RowBox[{"x", "/.", " ", "nicle"}]}], "\[IndentingNewLine]", 
+    "S", " ", "funkcijo", " ", "Solve", " ", "poi\[SHacek]\[CHacek]emo", " ", 
+     "ni\[CHacek]le", " ", "funkcije", " ", "f", " ", "tako"}], ",", 
+    RowBox[{
+     RowBox[{"da", " ", "re\[SHacek]imo", " ", "ena\[CHacek]bo", " ", 
+      RowBox[{"f", "[", "x", "]"}]}], "==", 
+     RowBox[{"0", " ", "glede", " ", "na", " ", "neznanko", " ", 
+      RowBox[{"x", ".", "S"}], " ", "tretjim", " ", "argumentom", " ", 
+      "Reals", " ", "dolo\[CHacek]imo"}]}], ",", 
+    RowBox[{"da", " ", "i\[SHacek]\[CHacek]emo", " ", "samo", " ", "realne", " ", 
+     RowBox[{"re\[SHacek]itve", ".", "Funkcija"}], " ", "vrne", " ", "seznam",
+      " ", "prepisovalnih", " ", "pravil"}]}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"nicle", " ", "=", " ", 
+   RowBox[{"Solve", "[", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"f", "[", "x", "]"}], "==", "0"}], ",", " ", "x", ",", " ", 
+     "Reals"}], "]"}]}], "\[IndentingNewLine]", "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{"Z", " ", "operatorjem"}], "/.", " ", 
+    RowBox[{
+    "uporabimo", " ", "prepisovalna", " ", "pravila", " ", "iz", " ", 
+     "seznama", " ", "nicle", " ", "na", " ", "simbolu", " ", 
+     RowBox[{"x", ".", "Tako"}], " ", "dobimo", " ", "seznam", " ", 
+     "\[SHacek]tevilskih", " ", "vrednosti", " ", "ni\[CHacek]el", " ", 
+     "brez", " ", "prepisovalnih", " ", "pravil"}]}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"xi", " ", "=", " ", 
+   RowBox[{"x", "/.", " ", "nicle"}]}], "\[IndentingNewLine]", 
+  "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+    "S", " ", "funkcijo", " ", "Table", " ", "sestavimo", " ", "seznam", " ", 
+     "to\[CHacek]k", " ", "na", " ", "grafu", " ", 
+     RowBox[{"funkcije", ".", "Z"}], " ", "zapisom", " ", 
+     RowBox[{"{", 
+      RowBox[{"x", ",", "xi"}], "}"}], " ", "dolo\[CHacek]imo"}], ",", 
+    RowBox[{
+    "da", " ", "x", " ", "zaporedoma", " ", "zavzame", " ", "vse", " ", 
+     "vrednosti", " ", "iz", " ", "seznama", " ", 
+     RowBox[{"xi", ".", "S"}], " ", "funkcijo", " ", "Point", " ", 
+     "ustvarimo", " ", "geometrijski", " ", "objekt", " ", "to\[CHacek]ke"}], 
+    ",", 
+    RowBox[{"pri", " ", "\[CHacek]emer", " ", "podamo", " ", "koordinati", " ", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{"x", ",", 
+        RowBox[{"f", "[", "x", "]"}]}], "}"}], ".", "Ker"}], " ", "gre", " ", 
+     "za", " ", "ni\[CHacek]le", " ", "funkcije"}], ",", 
+    RowBox[{"je", " ", "druga", " ", "koordinata", " ", "enaka", " ", "0"}]}],
+    "*)"}]}], "\[IndentingNewLine]", 
  RowBox[{
   RowBox[{"tocke", " ", "=", " ", 
    RowBox[{"Table", "[", 
@@ -503,25 +792,96 @@ Cell[BoxData[{
        RowBox[{"x", ",", " ", 
         RowBox[{"f", "[", "x", "]"}]}], "}"}], "]"}], ",", 
      RowBox[{"{", 
-      RowBox[{"x", ",", " ", "xi"}], "}"}]}], "]"}]}], 
-  "\[IndentingNewLine]"}], "\[IndentingNewLine]", 
- RowBox[{"odvodi", " ", "=", 
-  RowBox[{"x", "/.", " ", 
-   RowBox[{"Solve", "[", 
+      RowBox[{"x", ",", " ", "xi"}], "}"}]}], "]"}]}], "\[IndentingNewLine]", 
+  "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+    "Stacionarne", " ", "to\[CHacek]ke", " ", "poi\[SHacek]\[CHacek]emo", " ",
+      "tako"}], ",", " ", 
     RowBox[{
      RowBox[{
+     "da", " ", "prvi", " ", "odvod", " ", "funkcije", " ", "ena\[CHacek]imo",
+       " ", "z", " ", "0.", " ", "Z", " ", "zapisom", " ", 
       RowBox[{
-       RowBox[{"f", "'"}], "[", "x", "]"}], " ", "==", " ", "0"}], ",", " ", 
-     "x"}], "]"}]}]}], "\[IndentingNewLine]", 
- RowBox[{"stacionarneTocke", " ", "=", " ", 
-  RowBox[{"Table", "[", 
+       RowBox[{"f", "'"}], "[", "x", "]"}], " ", "izra\[CHacek]unamo", " ", 
+      "prvi", " ", "odvod", " ", 
+      RowBox[{"funkcije", ".", "S"}], " ", "funkcijo", " ", "Solve", " ", 
+      "re\[SHacek]imo", " ", "ena\[CHacek]bo", " ", "glede", " ", "na", " ", 
+      "neznanko", " ", 
+      RowBox[{"x", ".", " ", "Z"}], " ", "operatorjem"}], "/.", " ", 
+     RowBox[{
+     "uporabimo", " ", "dobljena", " ", "prepisovalna", " ", "pravila", " ", 
+      "na", " ", "simbolu", " ", "x", " ", "in", " ", "tako", " ", "dobimo", " ",
+       "seznam", " ", "prvih", " ", "koordinat", " ", "stacionarnih", " ", 
+      "to\[CHacek]k"}]}]}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"odvodi", " ", "=", 
+   RowBox[{"x", "/.", " ", 
+    RowBox[{"Solve", "[", 
+     RowBox[{
+      RowBox[{
+       RowBox[{
+        RowBox[{"f", "'"}], "[", "x", "]"}], " ", "==", " ", "0"}], ",", " ", 
+      "x"}], "]"}]}]}], "\[IndentingNewLine]", "\[IndentingNewLine]", 
+  RowBox[{"(*", 
    RowBox[{
-    RowBox[{"Point", "[", 
-     RowBox[{"{", 
-      RowBox[{"x", ",", " ", 
-       RowBox[{"f", "[", "x", "]"}]}], "}"}], "]"}], ",", 
+   "S", " ", "funkcijo", " ", "Table", " ", "se", " ", "sprehodimo", " ", 
+    "po", " ", "vrednostih", " ", "seznama", " ", 
+    RowBox[{"odvodi", ".", "Za"}], " ", "vsako", " ", "vrednost", " ", "x", " ",
+     "izra\[CHacek]unamo", " ", "pripadajo\[CHacek]o", " ", "vrednost", " ", 
+    RowBox[{
+     RowBox[{"f", "[", "x", "]"}], ".", "S"}], " ", "funkcijo", " ", "Point", 
+    " ", "iz", " ", "koordinat", " ", 
     RowBox[{"{", 
-     RowBox[{"x", ",", " ", "odvodi"}], "}"}]}], "]"}]}], "\[IndentingNewLine]", 
+     RowBox[{"x", ",", 
+      RowBox[{"f", "[", "x", "]"}]}], "}"}], " ", "ustvarimo", " ", 
+    "to\[CHacek]ko", " ", "in", " ", "tako", " ", "sestavimo", " ", "seznam", 
+    " ", "stacionarnih", " ", "to\[CHacek]k", " ", "na", " ", "grafu"}], 
+   "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"stacionarneTocke", " ", "=", " ", 
+   RowBox[{"Table", "[", 
+    RowBox[{
+     RowBox[{"Point", "[", 
+      RowBox[{"{", 
+       RowBox[{"x", ",", " ", 
+        RowBox[{"f", "[", "x", "]"}]}], "}"}], "]"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"x", ",", " ", "odvodi"}], "}"}]}], "]"}]}], 
+  "\[IndentingNewLine]", "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+    "S", " ", "funkcijo", " ", "Plot", " ", "nari\[SHacek]emo", " ", "graf", " ",
+      "funkcije", " ", 
+     RowBox[{"f", ".", " ", "Kot"}], " ", "prvi", " ", "argument", " ", 
+     "podamo", " ", "funkcijo"}], ",", 
+    RowBox[{"kot", " ", "drugi", " ", "argument", " ", "pa", " ", "seznam", " ", 
+     RowBox[{"{", 
+      RowBox[{"x", ",", 
+       RowBox[{
+        RowBox[{"-", "5"}], "/", "2"}], ",", 
+       RowBox[{"5", "/", "2"}]}], "}"}]}], ",", 
+    RowBox[{
+    "s", " ", "katerim", " ", "dolo\[CHacek]imo", " ", "spremenljivko", " ", 
+     "in", " ", "interval", " ", "risanja", " ", 
+     RowBox[{"grafa", ".", "Z"}], " ", "nastavitvijo", " ", "Epilog", " ", 
+     "na", " ", "\[ZHacek]e", " ", "narisan", " ", "graf", " ", "dodamo", " ",
+      "geometrijske", " ", 
+     RowBox[{"objekte", ".", " ", "S"}], " ", 
+     RowBox[{"PointSize", "[", "Large", "]"}], " ", "dolo\[CHacek]imo", " ", 
+     "velikost", " ", 
+     RowBox[{"to\[CHacek]k", ".", " ", "Z"}], " ", "Red", " ", 
+     "dolo\[CHacek]imo", " ", "rde\[CHacek]o", " ", "barvo", " ", "za", " ", 
+     "to\[CHacek]ke"}], ",", 
+    RowBox[{"ki", " ", "predstavljajo", " ", 
+     RowBox[{"ni\[CHacek]le", ".", " ", "Z"}], " ", "DarkGreen", " ", 
+     "spremenimo", " ", "barvo", " ", "v", " ", "temno", " ", "zeleno", " ", 
+     "za", " ", "to\[CHacek]ke"}], ",", 
+    RowBox[{
+    "ki", " ", "predstavljajo", " ", "stacionarne", " ", "to\[CHacek]ke", " ",
+      "funkcije"}]}], "*)"}]}], "\[IndentingNewLine]", 
  RowBox[{
   RowBox[{"Plot", "[", 
    RowBox[{
@@ -551,9 +911,11 @@ Cell[BoxData[{
    4.005982468014839*^9, 4.005982627375244*^9}, {4.005982657927887*^9, 
    4.0059826962566166`*^9}, {4.0059828173853016`*^9, 
    4.0059828635193577`*^9}, {4.005982921214079*^9, 4.0059829910704174`*^9}, {
-   4.005983029812998*^9, 4.0059830878435917`*^9}},
- CellLabel->
-  "In[249]:=",ExpressionUUID->"acf96f5e-0def-3041-a083-8f7564992ffe"],
+   4.005983029812998*^9, 4.0059830878435917`*^9}, {4.0061817967466564`*^9, 
+   4.0061818596984406`*^9}, {4.006181922416992*^9, 4.006181961440937*^9}, {
+   4.0061820039205856`*^9, 
+   4.0061820489074936`*^9}},ExpressionUUID->"acf96f5e-0def-3041-a083-\
+8f7564992ffe"],
 
 Cell[BoxData[
  RowBox[{"{", 
@@ -1563,18 +1925,81 @@ c7be98aa4c36"],
 Cell[CellGroupData[{
 
 Cell[BoxData[{
- RowBox[{"Clear", "[", 
-  RowBox[{"n", ",", " ", "resitev"}], "]"}], "\[IndentingNewLine]", 
  RowBox[{
-  RowBox[{"Delitelji4", "[", "n_", "]"}], ":=", 
-  RowBox[{
-   RowBox[{"Length", "[", 
-    RowBox[{"Divisors", "[", "n", "]"}], "]"}], "==", "4"}]}], "\[IndentingNewLine]", 
- RowBox[{"resitev", " ", "=", 
-  RowBox[{"Select", "[", 
+  RowBox[{"Clear", "[", 
+   RowBox[{"n", ",", " ", "resitev"}], "]"}], "\[IndentingNewLine]", 
+  "\[IndentingNewLine]", 
+  RowBox[{"(*", 
    RowBox[{
-    RowBox[{"Range", "[", "100", "]"}], ",", "Delitelji4"}], "]"}]}], "\[IndentingNewLine]", 
- RowBox[{"Length", "[", "resitev", "]"}], "\[IndentingNewLine]", 
+    RowBox[{"Definiramo", " ", "predikat", " ", "Delitelji4"}], ",", 
+    RowBox[{
+     RowBox[{"ki", " ", "sprejme", " ", "\[SHacek]tevilo", " ", 
+      RowBox[{"n", ".", " ", "S"}], " ", "funkcijo", " ", "Divisors", " ", 
+      "sestavimo", " ", "seznam", " ", "vseh", " ", "pozitivnih", " ", 
+      "deliteljev", " ", "\[SHacek]tevila", " ", 
+      RowBox[{"n", ".", " ", "S"}], " ", "funkcijo", " ", "Length", " ", 
+      "pre\[SHacek]tejemo", " ", "elemente", " ", "dobljenega", " ", 
+      RowBox[{"seznama", ".", " ", "Z"}], " ", "operatorjem"}], "==", 
+     "preverimo"}], ",", 
+    RowBox[{
+    "ali", " ", "je", " ", "\[SHacek]tevilo", " ", "deliteljev", " ", "enako",
+      " ", "4.", " ", "\[CapitalCHacek]e", " ", "pogoj", " ", "velja"}], ",", 
+    RowBox[{"predikat", " ", "vrne", " ", "True"}], ",", " ", 
+    RowBox[{"sicer", " ", "pa", " ", "False"}]}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"Delitelji4", "[", "n_", "]"}], ":=", 
+   RowBox[{
+    RowBox[{"Length", "[", 
+     RowBox[{"Divisors", "[", "n", "]"}], "]"}], "==", "4"}]}], 
+  "\[IndentingNewLine]", "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{"S", " ", "funkcijo", " ", 
+     RowBox[{"Range", "[", "100", "]"}], " ", "sestavimo", " ", "seznam", " ",
+      "naravnih", " ", "\[SHacek]tevil", " ", "od", " ", "1", " ", "do", " ", 
+     "vklju\[CHacek]no", " ", "100.", " ", "S", " ", "funkcijo", " ", 
+     "Select", " ", "iz", " ", "tega", " ", "seznama", " ", "izberemo", " ", 
+     "samo", " ", "tista", " ", "\[SHacek]tevila"}], ",", 
+    RowBox[{
+    "za", " ", "katera", " ", "predikat", " ", "Delitelji4", " ", "vrne", " ", 
+     RowBox[{"True", ".", "Dobljeni"}], " ", "seznam", " ", "shranimo", " ", 
+     "v", " ", "simbol", " ", "resitev"}]}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"resitev", " ", "=", 
+   RowBox[{"Select", "[", 
+    RowBox[{
+     RowBox[{"Range", "[", "100", "]"}], ",", "Delitelji4"}], "]"}]}], 
+  "\[IndentingNewLine]", "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+    "S", " ", "funkcijo", " ", "Length", " ", "pre\[SHacek]tejemo", " ", 
+     "elemente", " ", "seznama", " ", "resitev", " ", "in", " ", "tako", " ", 
+     "dobimo", " ", "\[SHacek]tevilo", " ", "naravnih", " ", "\[SHacek]tevil",
+      " ", "do", " ", "100"}], ",", 
+    RowBox[{
+    "ki", " ", "imajo", " ", "natanko", " ", "\[SHacek]tiri", " ", 
+     "delitelje"}]}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"Length", "[", "resitev", "]"}], "\[IndentingNewLine]", 
+  "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+    "S", " ", "funkcijo", " ", "Map", " ", "uporabimo", " ", "funkcijo", " ", 
+     "FactorInteger", " ", "na", " ", "vsakem", " ", "elementu", " ", 
+     "seznama", " ", 
+     RowBox[{"resitev", ".", "Funkcija"}], " ", "FactorInteger", " ", 
+     "razcepi", " ", "posamezno", " ", "\[SHacek]tevilo", " ", "na", " ", 
+     "prafaktorje", " ", "in", " ", "rezultat", " ", "vrne", " ", "v", " ", 
+     "obliki", " ", "parov"}], ",", 
+    RowBox[{
+    "kjer", " ", "prvi", " ", "element", " ", "predstavlja", " ", 
+     "pra\[SHacek]tevilo"}], ",", 
+    RowBox[{
+    "drugi", " ", "element", " ", "pa", " ", "njegovo", " ", "potenco"}]}], 
+   "*)"}]}], "\[IndentingNewLine]", 
  RowBox[{
   RowBox[{"Map", "[", 
    RowBox[{"FactorInteger", ",", " ", "resitev"}], "]"}], 
@@ -1583,9 +2008,9 @@ Cell[BoxData[{
    4.0059832172939663`*^9, {4.0059833302636395`*^9, 4.005983400815319*^9}, 
    4.005983433860262*^9, {4.005983470063814*^9, 4.005983600602598*^9}, {
    4.0059836379207764`*^9, 4.0059836975881233`*^9}, {4.0059837672450657`*^9, 
-   4.005983781654871*^9}},
- CellLabel->
-  "In[261]:=",ExpressionUUID->"284d456c-e256-2043-9198-0eec7a9a7f36"],
+   4.005983781654871*^9}, {4.0061820830386944`*^9, 
+   4.006182160464525*^9}},ExpressionUUID->"284d456c-e256-2043-9198-\
+0eec7a9a7f36"],
 
 Cell[BoxData[
  RowBox[{"{", 
@@ -1829,48 +2254,163 @@ Cell[TextData[{
 Cell[CellGroupData[{
 
 Cell[BoxData[{
- RowBox[{"Clear", "[", "odvod", "]"}], "\n", 
  RowBox[{
-  RowBox[{"odvod", "[", 
-   RowBox[{"x", "^", "n_"}], "]"}], " ", ":=", " ", 
-  RowBox[{"n", " ", 
-   RowBox[{"x", "^", 
-    RowBox[{"(", 
-     RowBox[{"n", " ", "-", " ", "1"}], ")"}]}]}]}], "\n", 
+  RowBox[{"Clear", "[", "odvod", "]"}], "\[IndentingNewLine]", "\n", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+    "Definiramo", " ", "prepisovalno", " ", "pravilo", " ", "za", " ", 
+     "odvod", " ", 
+     RowBox[{"potence", ".", "Z"}], " ", "zapisom", " ", "n_", " ", 
+     "dolo\[CHacek]imo", " ", "vzorec"}], ",", 
+    RowBox[{
+     RowBox[{"ki", " ", "predstavlja", " ", 
+      RowBox[{"eksponent", ".", "Z"}], " ", "operatorjem"}], ":=", 
+     RowBox[{"dolo\[CHacek]imo", " ", "pravilo"}]}], ",", 
+    RowBox[{"ki", " ", "se", " ", "uporabi"}], ",", 
+    RowBox[{
+    "ko", " ", "podani", " ", "izraz", " ", "ustreza", " ", "vzorcu", " ", 
+     RowBox[{"x", "^", "n"}]}]}], "*)"}]}], "\[IndentingNewLine]", 
  RowBox[{
-  RowBox[{"odvod", "[", 
-   RowBox[{"Sin", "[", "x", "]"}], "]"}], " ", ":=", " ", 
-  RowBox[{"Cos", "[", "x", "]"}]}], "\n", 
- RowBox[{
-  RowBox[{"odvod", "[", 
-   RowBox[{"u_", " ", "+", " ", "v_"}], "]"}], " ", ":=", " ", 
   RowBox[{
-   RowBox[{"odvod", "[", "u", "]"}], " ", "+", " ", 
-   RowBox[{"odvod", "[", "v", "]"}]}]}], "\n", 
- RowBox[{
-  RowBox[{"odvod", "[", "x", "]"}], " ", ":=", " ", "1"}], "\[IndentingNewLine]", 
- RowBox[{
-  RowBox[{"odvod", "[", 
-   RowBox[{"Cos", "[", "x", "]"}], "]"}], ":=", " ", 
-  RowBox[{"-", 
-   RowBox[{"Sin", "[", "x", "]"}]}]}], "\[IndentingNewLine]", 
- StyleBox[
-  RowBox[{"odvod", "[", 
+   RowBox[{"odvod", "[", 
+    RowBox[{"x", "^", "n_"}], "]"}], " ", ":=", " ", 
+   RowBox[{"n", " ", 
+    RowBox[{"x", "^", 
+     RowBox[{"(", 
+      RowBox[{"n", " ", "-", " ", "1"}], ")"}]}]}]}], "\[IndentingNewLine]", 
+  "\n", 
+  RowBox[{"(*", 
    RowBox[{
-    RowBox[{"x", "^", "2"}], " ", "+", " ", 
-    RowBox[{"Cos", "[", "x", "]"}]}], "]"}], "Code"], "\[IndentingNewLine]", 
+    RowBox[{
+    "Definiramo", " ", "prepisovalno", " ", "pravilo", " ", "za", " ", 
+     "odvod", " ", 
+     RowBox[{"sinusa", ".", "\[CapitalCHacek]e"}], " ", "je", " ", "argument",
+      " ", "funkcije", " ", "odvod", " ", "enak", " ", 
+     RowBox[{"Sin", "[", "x", "]"}]}], ",", 
+    RowBox[{"funkcija", " ", "vrne", " ", 
+     RowBox[{"Cos", "[", "x", "]"}]}]}], "*)"}]}], "\[IndentingNewLine]", 
  RowBox[{
-  RowBox[{"odvod", "[", 
-   RowBox[{"u_", " ", "*", " ", "v_"}], "]"}], " ", ":=", " ", 
   RowBox[{
+   RowBox[{"odvod", "[", 
+    RowBox[{"Sin", "[", "x", "]"}], "]"}], " ", ":=", " ", 
+   RowBox[{"Cos", "[", "x", "]"}]}], "\[IndentingNewLine]", "\n", 
+  RowBox[{"(*", 
    RowBox[{
-    RowBox[{"odvod", "[", "u", "]"}], "*", "v"}], " ", "+", " ", 
+    RowBox[{
+    "Definiramo", " ", "prepisovalno", " ", "pravilo", " ", "za", " ", 
+     "odvod", " ", 
+     RowBox[{"vsote", ".", " ", "Z"}], " ", "zapisoma", " ", "u_", " ", "in", 
+     " ", "v_", " ", "dolo\[CHacek]imo", " ", "vzorca", " ", "za", " ", "oba",
+      " ", "\[CHacek]lena", " ", 
+     RowBox[{"vsote", ".", " ", "Funkcija"}], " ", "odvod", " ", "se", " ", 
+     "uporabi", " ", "na", " ", "vsakem", " ", "\[CHacek]lenu", " ", 
+     "posebej"}], ",", " ", 
+    RowBox[{
+    "dobljena", " ", "odvoda", " ", "pa", " ", "se\[SHacek]tejemo"}]}], 
+   "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"odvod", "[", 
+    RowBox[{"u_", " ", "+", " ", "v_"}], "]"}], " ", ":=", " ", 
    RowBox[{
-    RowBox[{"odvod", "[", "v", "]"}], "*", "u"}]}]}], "\n", 
- StyleBox[
-  RowBox[{"odvod", "[", 
-   RowBox[{"x", " ", "*", " ", 
-    RowBox[{"Sin", "[", "x", "]"}]}], "]"}], "Code"], "\[IndentingNewLine]", 
+    RowBox[{"odvod", "[", "u", "]"}], " ", "+", " ", 
+    RowBox[{"odvod", "[", "v", "]"}]}]}], "\[IndentingNewLine]", "\n", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+    "Definiramo", " ", "prepisovalno", " ", "pravilo", " ", "za", " ", 
+     "odvod", " ", "simbola", " ", "x"}], ",", 
+    RowBox[{"katerega", " ", "odvod", " ", "je", " ", "enak", " ", "1"}]}], 
+   "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"odvod", "[", "x", "]"}], " ", ":=", " ", "1"}], 
+  "\[IndentingNewLine]", "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+    "Dodamo", " ", "prepisovalno", " ", "pravilo", " ", "za", " ", "odvod", " ", 
+     RowBox[{"kosinusa", ".", "\[CapitalCHacek]e"}], " ", "je", " ", 
+     "argument", " ", "funkcije", " ", "odvod", " ", "enak", " ", 
+     RowBox[{"Cos", "[", "x", "]"}]}], ",", 
+    RowBox[{
+    "funkcija", " ", "vrne", " ", "negativno", " ", "vrednost", " ", 
+     "sinusa"}]}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"odvod", "[", 
+    RowBox[{"Cos", "[", "x", "]"}], "]"}], ":=", " ", 
+   RowBox[{"-", 
+    RowBox[{"Sin", "[", "x", "]"}]}]}], "\[IndentingNewLine]", 
+  "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+    "Preverimo", " ", "delovanje", " ", "dodanega", " ", "prepisovalnega", " ", 
+     RowBox[{"pravila", ".", " ", "Funkcija"}], " ", "najprej", " ", 
+     "uporabi", " ", "pravilo", " ", "za", " ", "odvod", " ", "vsote"}], ",", 
+    RowBox[{
+    "nato", " ", "pa", " ", "uporabi", " ", "pravili", " ", "za", " ", 
+     "odvod", " ", "potence", " ", "in", " ", "kosinusa"}]}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  StyleBox[
+   RowBox[{"odvod", "[", 
+    RowBox[{
+     RowBox[{"x", "^", "2"}], " ", "+", " ", 
+     RowBox[{"Cos", "[", "x", "]"}]}], "]"}], "Code"], 
+  StyleBox["\n", "Code"], "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+    "Dodamo", " ", "prepisovalno", " ", "pravilo", " ", "za", " ", "odvod", " ", 
+     RowBox[{"produkta", ".", " ", "Z"}], " ", "zapisoma", " ", "u_", " ", 
+     "in", " ", "v_", " ", "dolo\[CHacek]imo", " ", "vzorca", " ", "za", " ", 
+     "oba", " ", 
+     RowBox[{"faktorja", ".", " ", "Odvod"}], " ", "prvega", " ", "faktorja", 
+     " ", "pomno\[ZHacek]imo", " ", "z", " ", "drugim", " ", "faktorjem"}], ",", 
+    RowBox[{
+    "odvod", " ", "drugega", " ", "faktorja", " ", "pa", " ", "s", " ", 
+     "prvim", " ", 
+     RowBox[{"faktorjem", ".", " ", "Dobljena"}], " ", "produkta", " ", 
+     "se\[SHacek]tejemo"}]}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"odvod", "[", 
+    RowBox[{"u_", " ", "*", " ", "v_"}], "]"}], " ", ":=", " ", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"odvod", "[", "u", "]"}], "*", "v"}], " ", "+", " ", 
+    RowBox[{
+     RowBox[{"odvod", "[", "v", "]"}], "*", "u"}]}]}], "\[IndentingNewLine]", 
+  "\n", 
+  RowBox[{"(*", 
+   RowBox[{
+   "Preverimo", " ", "delovanje", " ", "pravila", " ", "za", " ", "odvod", " ",
+     "produkta", " ", "na", " ", "primeru", " ", "produkta", " ", "simbola", " ",
+     "x", " ", "in", " ", "funkcije", " ", 
+    RowBox[{"Sin", "[", "x", "]"}]}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  StyleBox[
+   RowBox[{"odvod", "[", 
+    RowBox[{"x", " ", "*", " ", 
+     RowBox[{"Sin", "[", "x", "]"}]}], "]"}], "Code"], 
+  StyleBox["\n", "Code"], "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+    "Z", " ", "vgrajeno", " ", "funkcijo", " ", "D", " ", 
+     "izra\[CHacek]unamo", " ", "odvod", " ", "istega", " ", 
+     RowBox[{"izraza", ".", "Kot"}], " ", "prvi", " ", "argument", " ", 
+     "podamo", " ", "izraz"}], ",", 
+    RowBox[{"ki", " ", "ga", " ", "\[ZHacek]elimo", " ", "odvajati"}], ",", 
+    RowBox[{
+    "kot", " ", "drugi", " ", "argument", " ", "pa", " ", "spremenljivko", " ",
+      "x"}], ",", 
+    RowBox[{"po", " ", "kateri", " ", 
+     RowBox[{"odvajamo", ".", "Rezultat"}], " ", "primerjamo", " ", "z", " ", 
+     "rezultatom", " ", "na\[SHacek]e", " ", "funkcije", " ", "odvod"}]}], 
+   "*)"}]}], "\[IndentingNewLine]", 
  RowBox[{"D", 
   StyleBox["[", "Code"], 
   StyleBox[
@@ -1878,23 +2418,39 @@ Cell[BoxData[{
     RowBox[{"x", " ", "*", " ", 
      RowBox[{"Sin", "[", "x", "]"}]}], ",", " ", "x"}], "Code"], 
   StyleBox["]", "Code"]}], "\n", 
- StyleBox[
-  RowBox[{
+ RowBox[{
+  StyleBox[
    RowBox[{"odvod", "[", 
     RowBox[{"3", " ", 
-     RowBox[{"x", "^", "2"}]}], "]"}], "  ", 
+     RowBox[{"x", "^", "2"}]}], "]"}], "Code"], 
+  StyleBox["  ", "Code"], 
+  StyleBox[
    RowBox[{"(*", 
     RowBox[{
     "Ne", " ", "ve", " ", "kaj", " ", "je", " ", "odvod", " ", "od", " ", 
-     "konstante"}], "*)"}], "\n"}], "Code"], "\n"}], "Input",
+     "konstante"}], "*)"}], "Code"], 
+  StyleBox[" ", "Code"], 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+    "Funkcija", " ", "uporabi", " ", "pravilo", " ", "za", " ", "odvod", " ", 
+     RowBox[{"produkta", ".", "Ker"}], " ", "nismo", " ", "definirali", " ", 
+     "prepisovalnega", " ", "pravila", " ", "za", " ", "odvod", " ", 
+     "konstante"}], ",", 
+    RowBox[{"funkcija", " ", "ne", " ", "zna", " ", "izra\[CHacek]unati", " ", 
+     RowBox[{
+      RowBox[{"odvod", "[", "3", "]"}], ".", "Zato"}], " ", "rezultat", " ", 
+     "ostane", " ", "delno", " ", "neizra\[CHacek]unan"}]}], "*)"}], 
+  StyleBox["\n", "Code"]}], "\n"}], "Input",
  InitializationCell->True,
  CellChangeTimes->{
   4.005983893050089*^9, {4.0059841371377163`*^9, 4.0059841891761074`*^9}, 
    4.005984224068388*^9, {4.005984359237913*^9, 4.005984380128706*^9}, {
    4.005984535386141*^9, 4.005984565013344*^9}, {4.0059846116352863`*^9, 
    4.005984626068884*^9}, {4.0059847403762875`*^9, 4.005984791113907*^9}, {
-   4.0059848274527817`*^9, 4.005984840193939*^9}},
- CellLabel->"In[8]:=",ExpressionUUID->"de6ca637-0d82-427d-b13d-71e2ccaa8a38"],
+   4.0059848274527817`*^9, 4.005984840193939*^9}, {4.0061822197037086`*^9, 
+   4.0061823982307777`*^9}},ExpressionUUID->"de6ca637-0d82-427d-b13d-\
+71e2ccaa8a38"],
 
 Cell[BoxData[
  RowBox[{
@@ -1969,21 +2525,94 @@ ste pri\[CHacek]akovali?"
 Cell[CellGroupData[{
 
 Cell[BoxData[{
- RowBox[{"Clear", "[", "met", "]"}], "\[IndentingNewLine]", 
- StyleBox[
-  RowBox[{"met", " ", ":=", " ", 
-   RowBox[{"RandomInteger", "[", 
-    RowBox[{"{", 
-     RowBox[{"1", ",", " ", "6"}], "}"}], "]"}]}], "Code"], "\n", 
- StyleBox[
-  RowBox[{"Table", "[", 
-   RowBox[{"met", ",", " ", 
-    RowBox[{"{", 
-     RowBox[{"i", ",", " ", "1", ",", " ", "10"}], "}"}]}], "]"}], "Code"], "\n", 
- StyleBox[
-  RowBox[{
-   RowBox[{"Je6", "[", "n_", "]"}], ":=", " ", 
-   RowBox[{"n", "==", "6"}]}], "Code"], "\n", 
+ RowBox[{
+  RowBox[{"Clear", "[", "met", "]"}], "\[IndentingNewLine]", 
+  "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+    "S", " ", "funkcijo", " ", "RandomInteger", " ", "naklju\[CHacek]no", " ",
+      "izberemo", " ", "celo", " ", "\[SHacek]tevilo", " ", "med", " ", "1", " ",
+      "in", " ", "6"}], ",", 
+    RowBox[{
+     RowBox[{
+     "s", " ", "\[CHacek]imer", " ", "ponazorimo", " ", "met", " ", "igralne",
+       " ", 
+      RowBox[{"kocke", ".", "Z"}], " ", "operatorjem"}], ":=", 
+     "dolo\[CHacek]imo"}], ",", 
+    RowBox[{
+     RowBox[{
+     "da", " ", "se", " ", "naklju\[CHacek]no", " ", "\[SHacek]tevilo", " ", 
+      "ponovno", " ", "izbere", " ", "ob", " ", "vsakem", " ", "klicu", " ", 
+      "simbola", " ", 
+      RowBox[{"met", ".", "\[CapitalCHacek]e"}], " ", "bi", " ", "uporabili", 
+      " ", "operator"}], "="}], ",", 
+    RowBox[{
+    "bi", " ", "se", " ", "naklju\[CHacek]no", " ", "\[SHacek]tevilo", " ", 
+     "izbralo", " ", "samo", " ", "ob", " ", "prirejanju", " ", "vrednosti", " ",
+      "simbolu", " ", "met"}]}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  StyleBox[
+   RowBox[{"met", " ", ":=", " ", 
+    RowBox[{"RandomInteger", "[", 
+     RowBox[{"{", 
+      RowBox[{"1", ",", " ", "6"}], "}"}], "]"}]}], "Code"], 
+  StyleBox["\n", "Code"], "\n", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+    "S", " ", "funkcijo", " ", "Table", " ", "sestavimo", " ", "seznam", " ", 
+     "desetih", " ", "metov", " ", 
+     RowBox[{"kocke", ".", "Z"}], " ", "zapisom", " ", 
+     RowBox[{"{", 
+      RowBox[{"i", ",", "1", ",", "10"}], "}"}], " ", "dolo\[CHacek]imo", " ",
+      "\[SHacek]tevec", " ", "i"}], ",", 
+    RowBox[{
+    "ki", " ", "zavzame", " ", "vse", " ", "celo\[SHacek]tevilske", " ", 
+     "vrednosti", " ", "od", " ", "1", " ", "do", " ", "vklju\[CHacek]no", " ",
+      "10.", " ", "Pri", " ", "vsaki", " ", "ponovitvi", " ", "se", " ", 
+     "izraz", " ", "met", " ", "ponovno", " ", "izvede", " ", "in", " ", 
+     "dobljena", " ", "vrednost", " ", "se", " ", "doda", " ", "v", " ", 
+     "seznam"}]}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  StyleBox[
+   RowBox[{"Table", "[", 
+    RowBox[{"met", ",", " ", 
+     RowBox[{"{", 
+      RowBox[{"i", ",", " ", "1", ",", " ", "10"}], "}"}]}], "]"}], "Code"], 
+  "\n", "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{"Definiramo", " ", "predikat", " ", "Je6"}], ",", 
+    RowBox[{
+     RowBox[{"ki", " ", "sprejme", " ", "\[SHacek]tevilo", " ", 
+      RowBox[{"n", ".", " ", "Z"}], " ", "operatorjem"}], "==", "preverimo"}],
+     ",", 
+    RowBox[{
+    "ali", " ", "je", " ", "podano", " ", "\[SHacek]tevilo", " ", "enako", " ",
+      "6.", " ", "\[CapitalCHacek]e", " ", "pogoj", " ", "velja"}], ",", 
+    RowBox[{"predikat", " ", "vrne", " ", "True"}], ",", 
+    RowBox[{"sicer", " ", "pa", " ", "False"}]}], "*)"}]}], "\n", 
+ RowBox[{
+  StyleBox[
+   RowBox[{
+    RowBox[{"Je6", "[", "n_", "]"}], ":=", " ", 
+    RowBox[{"n", "==", "6"}]}], "Code"], "\[IndentingNewLine]", 
+  StyleBox["\n", "Code"], 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+    "S", " ", "funkcijo", " ", "Table", " ", "najprej", " ", "sestavimo", " ",
+      "seznam", " ", "600", " ", "neodvisnih", " ", "metov", " ", 
+     RowBox[{"kocke", ".", "S"}], " ", "funkcijo", " ", "Select", " ", "iz", " ",
+      "dobljenega", " ", "seznama", " ", "izberemo", " ", "samo", " ", 
+     "tiste", " ", "elemente"}], ",", 
+    RowBox[{"za", " ", "katere", " ", "predikat", " ", "Je6", " ", "vrne", " ", 
+     RowBox[{"True", ".", "S"}], " ", "funkcijo", " ", "Length", " ", 
+     "pre\[SHacek]tejemo", " ", "elemente", " ", "dobljenega", " ", "seznama",
+      " ", "in", " ", "tako", " ", "ugotovimo"}], ",", 
+    RowBox[{"kolikokrat", " ", "je", " ", "padla", " ", "\[SHacek]estica"}]}],
+    "*)"}]}], "\n", 
  RowBox[{"Length", 
   StyleBox["[", "Code"], 
   StyleBox[
@@ -1997,9 +2626,11 @@ Cell[BoxData[{
   StyleBox["]", "Code"]}]}], "Input",
  CellChangeTimes->{{4.0059848745519753`*^9, 4.0059848864200344`*^9}, {
   4.005984951483959*^9, 4.0059849634744453`*^9}, {4.005985014679594*^9, 
-  4.005985160282753*^9}},
- CellLabel->
-  "In[356]:=",ExpressionUUID->"65cb1c87-fb40-6149-b8fd-b797c37fe0d6"],
+  4.005985160282753*^9}, {4.006182436043085*^9, 4.0061824379624233`*^9}, {
+  4.006182481741476*^9, 4.0061824828973007`*^9}, {4.006182958954214*^9, 
+  4.0061829999164543`*^9}, {4.0061830879227505`*^9, 
+  4.006183088780323*^9}},ExpressionUUID->"65cb1c87-fb40-6149-b8fd-\
+b797c37fe0d6"],
 
 Cell[BoxData[
  RowBox[{"{", 
@@ -9527,139 +10158,141 @@ Cell[971, 32, 88, 0, 52, "Section",ExpressionUUID->"058b1668-b379-4262-8371-18e1
 Cell[CellGroupData[{
 Cell[1084, 36, 86, 0, 42, "Subsection",ExpressionUUID->"97100451-4636-468a-9aaf-ecf79bad34b7"],
 Cell[1173, 38, 1553, 42, 79, "Text",ExpressionUUID->"4894bacd-a505-4c2f-8576-5b94125cc708"],
+Cell[2729, 82, 328, 8, 37, "Input",ExpressionUUID->"f081a942-dac8-0f4a-aa29-ca7fe41291bb"],
 Cell[CellGroupData[{
-Cell[2751, 84, 1706, 43, 141, "Input",ExpressionUUID->"bd327ebd-693d-44d5-9c4a-965eb31e2cf7",
+Cell[3082, 94, 5176, 121, 355, "Input",ExpressionUUID->"bd327ebd-693d-44d5-9c4a-965eb31e2cf7",
  InitializationCell->True],
-Cell[4460, 129, 597, 15, 25, "Output",ExpressionUUID->"7f760743-c287-5b47-bf40-a44fb0c74811"],
-Cell[5060, 146, 525, 12, 38, "Output",ExpressionUUID->"2167baa2-c7bd-4840-909c-4af49a8fd182"],
-Cell[5588, 160, 420, 8, 36, "Output",ExpressionUUID->"dc344883-d817-8544-b7f1-e126fe9f70b2"],
-Cell[6011, 170, 397, 7, 25, "Output",ExpressionUUID->"e645b50e-8e93-824f-ba84-5272c8c416f3"]
+Cell[8261, 217, 597, 15, 25, "Output",ExpressionUUID->"7f760743-c287-5b47-bf40-a44fb0c74811"],
+Cell[8861, 234, 525, 12, 38, "Output",ExpressionUUID->"2167baa2-c7bd-4840-909c-4af49a8fd182"],
+Cell[9389, 248, 420, 8, 36, "Output",ExpressionUUID->"dc344883-d817-8544-b7f1-e126fe9f70b2"],
+Cell[9812, 258, 397, 7, 25, "Output",ExpressionUUID->"e645b50e-8e93-824f-ba84-5272c8c416f3"]
 }, Open  ]],
-Cell[6423, 180, 154, 3, 22, "Input",ExpressionUUID->"2298c4ca-d444-3147-a9c8-ed050c70c0cf"]
+Cell[10224, 268, 154, 3, 22, "Input",ExpressionUUID->"2298c4ca-d444-3147-a9c8-ed050c70c0cf"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[6614, 188, 86, 0, 42, "Subsection",ExpressionUUID->"fe7f79ba-7a97-41e6-89f8-b394b1693a24"],
-Cell[6703, 190, 881, 29, 29, "Text",ExpressionUUID->"e09058a6-cbfe-4ad1-81c2-3d6e4f684e29"],
+Cell[10415, 276, 86, 0, 42, "Subsection",ExpressionUUID->"fe7f79ba-7a97-41e6-89f8-b394b1693a24"],
+Cell[10504, 278, 881, 29, 30, "Text",ExpressionUUID->"e09058a6-cbfe-4ad1-81c2-3d6e4f684e29"],
 Cell[CellGroupData[{
-Cell[7609, 223, 813, 23, 66, "Input",ExpressionUUID->"fcaa238d-578b-d542-b562-e5a28cdc97ce"],
-Cell[8425, 248, 175, 2, 25, "Output",ExpressionUUID->"169b5ba0-a070-f14d-83a9-79ac6d90acab"]
+Cell[11410, 311, 2375, 59, 158, "Input",ExpressionUUID->"fcaa238d-578b-d542-b562-e5a28cdc97ce"],
+Cell[13788, 372, 175, 2, 25, "Output",ExpressionUUID->"169b5ba0-a070-f14d-83a9-79ac6d90acab"]
 }, Open  ]],
-Cell[8615, 253, 615, 21, 51, "Input",ExpressionUUID->"f9c3c220-22d6-604e-999a-c3cea3c1ec95"],
-Cell[9233, 276, 184, 3, 22, "Input",ExpressionUUID->"68ddd861-79df-4f4c-aeca-ff0708555ea6"],
-Cell[9420, 281, 543, 11, 22, "Input",ExpressionUUID->"17f46022-4163-9740-b102-3c99d6938570"],
+Cell[13978, 377, 615, 21, 52, "Input",ExpressionUUID->"f9c3c220-22d6-604e-999a-c3cea3c1ec95"],
+Cell[14596, 400, 184, 3, 22, "Input",ExpressionUUID->"68ddd861-79df-4f4c-aeca-ff0708555ea6"],
+Cell[14783, 405, 543, 11, 22, "Input",ExpressionUUID->"17f46022-4163-9740-b102-3c99d6938570"],
 Cell[CellGroupData[{
-Cell[9988, 296, 858, 29, 51, "Input",ExpressionUUID->"e3689195-b262-1d42-9424-dcaef5ed21d1"],
-Cell[10849, 327, 708, 22, 36, "Output",ExpressionUUID->"87608281-37fa-9f43-8e6f-648a1dcaf0ea"]
+Cell[15351, 420, 2229, 57, 113, "Input",ExpressionUUID->"e3689195-b262-1d42-9424-dcaef5ed21d1"],
+Cell[17583, 479, 708, 22, 38, "Output",ExpressionUUID->"87608281-37fa-9f43-8e6f-648a1dcaf0ea"]
 }, Open  ]]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[11606, 355, 86, 0, 42, "Subsection",ExpressionUUID->"3da12ca0-2442-4e77-a9e3-dabb70fb8d11"],
-Cell[11695, 357, 399, 7, 44, "Text",ExpressionUUID->"fe987636-fe3a-484b-9d24-b8a476ac2e5f"],
+Cell[18340, 507, 86, 0, 42, "Subsection",ExpressionUUID->"3da12ca0-2442-4e77-a9e3-dabb70fb8d11"],
+Cell[18429, 509, 399, 7, 27, "Text",ExpressionUUID->"fe987636-fe3a-484b-9d24-b8a476ac2e5f"],
 Cell[CellGroupData[{
-Cell[12119, 368, 934, 22, 37, "Input",ExpressionUUID->"37f0f792-58fc-e548-a5b1-0ff468c90dd1"],
-Cell[13056, 392, 347, 8, 25, "Output",ExpressionUUID->"e9ac23af-5d43-d64a-adc9-563c171aa695"]
+Cell[18853, 520, 3619, 81, 250, "Input",ExpressionUUID->"37f0f792-58fc-e548-a5b1-0ff468c90dd1"],
+Cell[22475, 603, 347, 8, 25, "Output",ExpressionUUID->"e9ac23af-5d43-d64a-adc9-563c171aa695"]
 }, Open  ]],
-Cell[13418, 403, 184, 3, 22, "Input",ExpressionUUID->"f1c71016-0e05-4756-80ac-08152b392637"]
+Cell[22837, 614, 184, 3, 22, "Input",ExpressionUUID->"f1c71016-0e05-4756-80ac-08152b392637"]
 }, Open  ]]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[13651, 412, 91, 0, 52, "Section",ExpressionUUID->"52e5bffd-0591-4fcb-b7a9-d238ddfdfc29"],
+Cell[23070, 623, 91, 0, 52, "Section",ExpressionUUID->"52e5bffd-0591-4fcb-b7a9-d238ddfdfc29"],
 Cell[CellGroupData[{
-Cell[13767, 416, 86, 0, 42, "Subsection",ExpressionUUID->"de32f89a-b822-4f59-9c43-8594bbbd7c20"],
-Cell[13856, 418, 2085, 56, 117, "Text",ExpressionUUID->"8804b6b8-6119-4f23-8c67-1a05f5e103e2"],
+Cell[23186, 627, 86, 0, 42, "Subsection",ExpressionUUID->"de32f89a-b822-4f59-9c43-8594bbbd7c20"],
+Cell[23275, 629, 2085, 56, 117, "Text",ExpressionUUID->"8804b6b8-6119-4f23-8c67-1a05f5e103e2"],
+Cell[25363, 687, 452, 11, 22, "Input",ExpressionUUID->"1ec8278f-694c-ba41-9e6a-6d7f65651fcd"],
 Cell[CellGroupData[{
-Cell[15966, 478, 3224, 77, 190, "Input",ExpressionUUID->"acf96f5e-0def-3041-a083-8f7564992ffe"],
-Cell[19193, 557, 1091, 24, 25, "Output",ExpressionUUID->"2544cef7-075e-f14d-a72b-a53083bf86f3"],
-Cell[20287, 583, 867, 16, 25, "Output",ExpressionUUID->"36269414-f457-e446-b004-3911f611ea04"],
-Cell[21157, 601, 1209, 28, 25, "Output",ExpressionUUID->"9992c527-9148-9c4e-a887-65b78b5c0e58"],
-Cell[22369, 631, 910, 19, 42, "Output",ExpressionUUID->"e5a20165-fe14-fd4b-a2d3-bdd9c0e7f7e9"],
-Cell[23282, 652, 1273, 32, 42, "Output",ExpressionUUID->"d0f429e8-8f45-ca4a-9adb-84c5569f1baf"],
-Cell[24558, 686, 46706, 819, 192, "Output",ExpressionUUID->"a38c7ff4-5347-7b43-9b29-56581a3e8fc0"]
+Cell[25840, 702, 9678, 215, 646, "Input",ExpressionUUID->"acf96f5e-0def-3041-a083-8f7564992ffe"],
+Cell[35521, 919, 1091, 24, 25, "Output",ExpressionUUID->"2544cef7-075e-f14d-a72b-a53083bf86f3"],
+Cell[36615, 945, 867, 16, 25, "Output",ExpressionUUID->"36269414-f457-e446-b004-3911f611ea04"],
+Cell[37485, 963, 1209, 28, 25, "Output",ExpressionUUID->"9992c527-9148-9c4e-a887-65b78b5c0e58"],
+Cell[38697, 993, 910, 19, 44, "Output",ExpressionUUID->"e5a20165-fe14-fd4b-a2d3-bdd9c0e7f7e9"],
+Cell[39610, 1014, 1273, 32, 44, "Output",ExpressionUUID->"d0f429e8-8f45-ca4a-9adb-84c5569f1baf"],
+Cell[40886, 1048, 46706, 819, 192, "Output",ExpressionUUID->"a38c7ff4-5347-7b43-9b29-56581a3e8fc0"]
 }, Open  ]],
-Cell[71279, 1508, 184, 3, 22, "Input",ExpressionUUID->"ee3d381c-244e-4187-aae7-d3bc5d34e7d8"]
+Cell[87607, 1870, 184, 3, 22, "Input",ExpressionUUID->"ee3d381c-244e-4187-aae7-d3bc5d34e7d8"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[71500, 1516, 86, 0, 42, "Subsection",ExpressionUUID->"061cc584-a20b-48a3-9883-4b05a1919b86"],
-Cell[71589, 1518, 779, 21, 79, "Text",ExpressionUUID->"ce51f59f-558a-47f7-90b4-683fb4d269ce"],
-Cell[72371, 1541, 350, 9, 22, "Input",ExpressionUUID->"e68bbd62-207f-a14e-a30b-8049bed0ff78"],
-Cell[72724, 1552, 301, 8, 37, "Input",ExpressionUUID->"37543d95-6df9-427f-8332-c7be98aa4c36"],
+Cell[87828, 1878, 86, 0, 42, "Subsection",ExpressionUUID->"061cc584-a20b-48a3-9883-4b05a1919b86"],
+Cell[87917, 1880, 779, 21, 97, "Text",ExpressionUUID->"ce51f59f-558a-47f7-90b4-683fb4d269ce"],
+Cell[88699, 1903, 350, 9, 22, "Input",ExpressionUUID->"e68bbd62-207f-a14e-a30b-8049bed0ff78"],
+Cell[89052, 1914, 301, 8, 37, "Input",ExpressionUUID->"37543d95-6df9-427f-8332-c7be98aa4c36"],
 Cell[CellGroupData[{
-Cell[73050, 1564, 1078, 23, 113, "Input",ExpressionUUID->"284d456c-e256-2043-9198-0eec7a9a7f36"],
-Cell[74131, 1589, 571, 10, 25, "Output",ExpressionUUID->"48c7296b-fcf0-da4a-ab91-634a11aafbe8"],
-Cell[74705, 1601, 178, 3, 25, "Output",ExpressionUUID->"5a0cb0bb-12df-dd47-88c6-6e773547eec8"],
-Cell[74886, 1606, 5344, 191, 86, "Output",ExpressionUUID->"c6434512-5e57-c441-adab-ccc89af0b042"]
+Cell[89378, 1926, 4043, 86, 357, "Input",ExpressionUUID->"284d456c-e256-2043-9198-0eec7a9a7f36"],
+Cell[93424, 2014, 571, 10, 40, "Output",ExpressionUUID->"48c7296b-fcf0-da4a-ab91-634a11aafbe8"],
+Cell[93998, 2026, 178, 3, 25, "Output",ExpressionUUID->"5a0cb0bb-12df-dd47-88c6-6e773547eec8"],
+Cell[94179, 2031, 5344, 191, 101, "Output",ExpressionUUID->"c6434512-5e57-c441-adab-ccc89af0b042"]
 }, Open  ]]
 }, Open  ]]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[80291, 1804, 94, 0, 52, "Section",ExpressionUUID->"81666535-fdf6-4629-a1ef-5bfcd6f563c0"],
+Cell[99584, 2229, 94, 0, 52, "Section",ExpressionUUID->"81666535-fdf6-4629-a1ef-5bfcd6f563c0"],
 Cell[CellGroupData[{
-Cell[80410, 1808, 86, 0, 42, "Subsection",ExpressionUUID->"a72bc7da-b3ba-43f2-a95a-136674548183"],
-Cell[80499, 1810, 639, 16, 79, "Text",ExpressionUUID->"8f609e27-cfdb-4b78-a754-19c608bde3c8"],
+Cell[99703, 2233, 86, 0, 42, "Subsection",ExpressionUUID->"a72bc7da-b3ba-43f2-a95a-136674548183"],
+Cell[99792, 2235, 639, 16, 79, "Text",ExpressionUUID->"8f609e27-cfdb-4b78-a754-19c608bde3c8"],
 Cell[CellGroupData[{
-Cell[81163, 1830, 2413, 66, 218, "Input",ExpressionUUID->"de6ca637-0d82-427d-b13d-71e2ccaa8a38",
+Cell[100456, 2255, 8006, 197, 568, "Input",ExpressionUUID->"de6ca637-0d82-427d-b13d-71e2ccaa8a38",
  InitializationCell->True],
-Cell[83579, 1898, 348, 7, 25, "Output",ExpressionUUID->"c26fe4e0-1476-694c-a927-d138801b9c9e"],
-Cell[83930, 1907, 379, 8, 25, "Output",ExpressionUUID->"c4e7a553-4d59-f346-a2e3-6edce1d275df"],
-Cell[84312, 1917, 379, 8, 25, "Output",ExpressionUUID->"9380c236-1d3c-1f41-bf52-c9f2f57d6144"],
-Cell[84694, 1927, 398, 9, 25, "Output",ExpressionUUID->"17c0aaf3-aa9b-6d40-9488-3acb414abcb3"]
+Cell[108465, 2454, 348, 7, 25, "Output",ExpressionUUID->"c26fe4e0-1476-694c-a927-d138801b9c9e"],
+Cell[108816, 2463, 379, 8, 25, "Output",ExpressionUUID->"c4e7a553-4d59-f346-a2e3-6edce1d275df"],
+Cell[109198, 2473, 379, 8, 25, "Output",ExpressionUUID->"9380c236-1d3c-1f41-bf52-c9f2f57d6144"],
+Cell[109580, 2483, 398, 9, 25, "Output",ExpressionUUID->"17c0aaf3-aa9b-6d40-9488-3acb414abcb3"]
 }, Open  ]]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[85141, 1942, 86, 0, 42, "Subsection",ExpressionUUID->"8eb89826-d902-43be-a50c-8959c2af69a1"],
-Cell[85230, 1944, 809, 22, 79, "Text",ExpressionUUID->"42a40036-e2f7-4e6b-a4b5-587e2440bc61"],
+Cell[110027, 2498, 86, 0, 42, "Subsection",ExpressionUUID->"8eb89826-d902-43be-a50c-8959c2af69a1"],
+Cell[110116, 2500, 809, 22, 79, "Text",ExpressionUUID->"42a40036-e2f7-4e6b-a4b5-587e2440bc61"],
 Cell[CellGroupData[{
-Cell[86064, 1970, 1105, 31, 83, "Input",ExpressionUUID->"65cb1c87-fb40-6149-b8fd-b797c37fe0d6"],
-Cell[87172, 2003, 435, 9, 25, "Output",ExpressionUUID->"10988c5c-e1da-c14f-b5c6-f73f67e052d6"],
-Cell[87610, 2014, 304, 5, 25, "Output",ExpressionUUID->"7028a950-d250-264d-a1ea-d5d5ad0f10c8"]
+Cell[110950, 2526, 4584, 106, 250, "Input",ExpressionUUID->"65cb1c87-fb40-6149-b8fd-b797c37fe0d6"],
+Cell[115537, 2634, 435, 9, 25, "Output",ExpressionUUID->"10988c5c-e1da-c14f-b5c6-f73f67e052d6"],
+Cell[115975, 2645, 304, 5, 25, "Output",ExpressionUUID->"7028a950-d250-264d-a1ea-d5d5ad0f10c8"]
 }, Open  ]],
-Cell[87929, 2022, 149, 3, 37, "Input",ExpressionUUID->"40bcb92c-79e8-954a-be93-45de2146c5f0"],
-Cell[88081, 2027, 184, 3, 22, "Input",ExpressionUUID->"160ecddd-bdb4-4fe9-a917-501ef27cba49"]
+Cell[116294, 2653, 149, 3, 37, "Input",ExpressionUUID->"40bcb92c-79e8-954a-be93-45de2146c5f0"],
+Cell[116446, 2658, 184, 3, 22, "Input",ExpressionUUID->"160ecddd-bdb4-4fe9-a917-501ef27cba49"]
 }, Open  ]]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[88314, 2036, 90, 0, 52, "Section",ExpressionUUID->"92739d6e-b1a7-4330-9ebc-4490f784cf50"],
+Cell[116679, 2667, 90, 0, 52, "Section",ExpressionUUID->"92739d6e-b1a7-4330-9ebc-4490f784cf50"],
 Cell[CellGroupData[{
-Cell[88429, 2040, 86, 0, 42, "Subsection",ExpressionUUID->"c8a78f15-20e3-4a4c-8a8a-b7364425bc99"],
-Cell[88518, 2042, 3726, 100, 224, "Text",ExpressionUUID->"0b66b9d2-e37a-4ab3-812b-8ae7717e7ab6"],
-Cell[92247, 2144, 464, 13, 35, "Text",ExpressionUUID->"56aacda3-ad78-40d8-ada6-f5a3ff21af90"],
-Cell[92714, 2159, 184, 3, 22, "Input",ExpressionUUID->"80fb367f-a1d7-449f-8f1f-0b16960dc66c"],
-Cell[92901, 2164, 861, 15, 22, "Input",ExpressionUUID->"5f7cf80f-0be4-c842-9ab0-5bbe317779c7"],
-Cell[93765, 2181, 239, 5, 22, "Input",ExpressionUUID->"6fa0b3d2-20d0-f640-aef9-3f27c0cb73e2"],
+Cell[116794, 2671, 86, 0, 42, "Subsection",ExpressionUUID->"c8a78f15-20e3-4a4c-8a8a-b7364425bc99"],
+Cell[116883, 2673, 3726, 100, 312, "Text",ExpressionUUID->"0b66b9d2-e37a-4ab3-812b-8ae7717e7ab6"],
+Cell[120612, 2775, 464, 13, 35, "Text",ExpressionUUID->"56aacda3-ad78-40d8-ada6-f5a3ff21af90"],
+Cell[121079, 2790, 184, 3, 22, "Input",ExpressionUUID->"80fb367f-a1d7-449f-8f1f-0b16960dc66c"],
+Cell[121266, 2795, 861, 15, 22, "Input",ExpressionUUID->"5f7cf80f-0be4-c842-9ab0-5bbe317779c7"],
+Cell[122130, 2812, 239, 5, 22, "Input",ExpressionUUID->"6fa0b3d2-20d0-f640-aef9-3f27c0cb73e2"],
 Cell[CellGroupData[{
-Cell[94029, 2190, 22977, 595, 1374, "Input",ExpressionUUID->"33b9226e-3111-e34f-ba16-b507b58ccf5d"],
-Cell[117009, 2787, 1523, 27, 25, "Output",ExpressionUUID->"b5cec26d-24f8-774c-acf8-c968d921eeb7"],
-Cell[118535, 2816, 1411, 23, 25, "Output",ExpressionUUID->"13d42abc-ac08-e548-a91c-59e5661c9af4"],
-Cell[119949, 2841, 1521, 27, 25, "Output",ExpressionUUID->"8032b5d9-0479-fb45-9eae-13e6ded1e85f"],
-Cell[121473, 2870, 1409, 23, 25, "Output",ExpressionUUID->"660576a5-deab-5d4f-8803-4fd73f8cd6e8"],
-Cell[122885, 2895, 54414, 954, 192, "Output",ExpressionUUID->"f74d8920-621f-5049-988d-0de870d61ee2"],
-Cell[177302, 3851, 1374, 21, 25, "Output",ExpressionUUID->"e0517e57-3df2-e843-a812-ecdaed52ebff"],
-Cell[178679, 3874, 1355, 20, 25, "Output",ExpressionUUID->"8e70accc-6e43-334f-8953-48dfcadda6fc"],
-Cell[180037, 3896, 1347, 20, 25, "Output",ExpressionUUID->"3f6e82b0-207d-5943-b517-d2a429f18d58"],
-Cell[181387, 3918, 1367, 21, 25, "Output",ExpressionUUID->"7b681373-194c-be4d-9733-f38b1deb2e92"],
-Cell[182757, 3941, 1439, 24, 38, "Output",ExpressionUUID->"4fe9303d-60f9-9f48-b010-9866b872fcfe"],
-Cell[184199, 3967, 1434, 24, 38, "Output",ExpressionUUID->"76f58a50-3f3a-2947-9d4a-6f66f479c6cc"],
-Cell[185636, 3993, 1433, 24, 25, "Output",ExpressionUUID->"56481cb7-b6f3-5c40-a338-ff9179b72ec5"],
-Cell[187072, 4019, 1450, 24, 38, "Output",ExpressionUUID->"f7246147-6cdc-e14b-ade8-841c0552babe"],
-Cell[188525, 4045, 64293, 1127, 193, "Output",ExpressionUUID->"dc1496a0-39d6-fb4b-adba-654e3893d843"],
-Cell[252821, 5174, 116204, 2021, 192, "Output",ExpressionUUID->"bf633eb4-853f-0e41-8ce3-1b4226feb6b2"],
-Cell[369028, 7197, 71239, 1259, 193, "Output",ExpressionUUID->"e26a88c7-5aae-5e44-b73e-a09d02d1dd87"],
-Cell[440270, 8458, 1423, 23, 38, "Output",ExpressionUUID->"0a52fab8-f599-e244-b1d4-f1d921b8888b"],
-Cell[441696, 8483, 1502, 26, 25, "Output",ExpressionUUID->"8d64ba57-e520-5f4a-b6f3-873d5e73c9db"],
-Cell[443201, 8511, 1390, 22, 25, "Output",ExpressionUUID->"3b28497e-c26c-1848-a621-1942ceaeda28"],
-Cell[444594, 8535, 1521, 27, 25, "Output",ExpressionUUID->"528a4879-8045-934e-986f-b5d21507c369"],
-Cell[446118, 8564, 1411, 23, 25, "Output",ExpressionUUID->"33e4acbe-51ef-c64a-ac59-b3932337e29b"],
-Cell[447532, 8589, 40888, 729, 192, "Output",ExpressionUUID->"92e02fa8-31a9-0e44-9de5-3002dd0afb4a"],
-Cell[488423, 9320, 1374, 21, 25, "Output",ExpressionUUID->"dc34e90c-b907-9243-a3e5-5c5acb9097c5"],
-Cell[489800, 9343, 1355, 20, 25, "Output",ExpressionUUID->"b51a641a-ba51-5e44-ac75-af293e67ddb7"],
-Cell[491158, 9365, 1347, 20, 25, "Output",ExpressionUUID->"8b0a0407-60f2-ac49-9684-401afbc07d4e"],
-Cell[492508, 9387, 1369, 21, 25, "Output",ExpressionUUID->"aa9adc17-81e4-9048-bf36-a23aefcd0a1b"],
-Cell[493880, 9410, 1416, 23, 25, "Output",ExpressionUUID->"7f006631-315d-eb4b-9d97-38bf0cdc79b8"],
-Cell[495299, 9435, 1387, 22, 25, "Output",ExpressionUUID->"2a4aa4b0-617d-7045-95ab-2b80690d4af2"],
-Cell[496689, 9459, 1435, 24, 25, "Output",ExpressionUUID->"c4903ac4-db1e-c046-9eef-e193891d23fa"]
+Cell[122394, 2821, 22977, 595, 1542, "Input",ExpressionUUID->"33b9226e-3111-e34f-ba16-b507b58ccf5d"],
+Cell[145374, 3418, 1523, 27, 25, "Output",ExpressionUUID->"b5cec26d-24f8-774c-acf8-c968d921eeb7"],
+Cell[146900, 3447, 1411, 23, 25, "Output",ExpressionUUID->"13d42abc-ac08-e548-a91c-59e5661c9af4"],
+Cell[148314, 3472, 1521, 27, 25, "Output",ExpressionUUID->"8032b5d9-0479-fb45-9eae-13e6ded1e85f"],
+Cell[149838, 3501, 1409, 23, 25, "Output",ExpressionUUID->"660576a5-deab-5d4f-8803-4fd73f8cd6e8"],
+Cell[151250, 3526, 54414, 954, 192, "Output",ExpressionUUID->"f74d8920-621f-5049-988d-0de870d61ee2"],
+Cell[205667, 4482, 1374, 21, 25, "Output",ExpressionUUID->"e0517e57-3df2-e843-a812-ecdaed52ebff"],
+Cell[207044, 4505, 1355, 20, 25, "Output",ExpressionUUID->"8e70accc-6e43-334f-8953-48dfcadda6fc"],
+Cell[208402, 4527, 1347, 20, 25, "Output",ExpressionUUID->"3f6e82b0-207d-5943-b517-d2a429f18d58"],
+Cell[209752, 4549, 1367, 21, 25, "Output",ExpressionUUID->"7b681373-194c-be4d-9733-f38b1deb2e92"],
+Cell[211122, 4572, 1439, 24, 38, "Output",ExpressionUUID->"4fe9303d-60f9-9f48-b010-9866b872fcfe"],
+Cell[212564, 4598, 1434, 24, 38, "Output",ExpressionUUID->"76f58a50-3f3a-2947-9d4a-6f66f479c6cc"],
+Cell[214001, 4624, 1433, 24, 25, "Output",ExpressionUUID->"56481cb7-b6f3-5c40-a338-ff9179b72ec5"],
+Cell[215437, 4650, 1450, 24, 38, "Output",ExpressionUUID->"f7246147-6cdc-e14b-ade8-841c0552babe"],
+Cell[216890, 4676, 64293, 1127, 193, "Output",ExpressionUUID->"dc1496a0-39d6-fb4b-adba-654e3893d843"],
+Cell[281186, 5805, 116204, 2021, 192, "Output",ExpressionUUID->"bf633eb4-853f-0e41-8ce3-1b4226feb6b2"],
+Cell[397393, 7828, 71239, 1259, 193, "Output",ExpressionUUID->"e26a88c7-5aae-5e44-b73e-a09d02d1dd87"],
+Cell[468635, 9089, 1423, 23, 38, "Output",ExpressionUUID->"0a52fab8-f599-e244-b1d4-f1d921b8888b"],
+Cell[470061, 9114, 1502, 26, 25, "Output",ExpressionUUID->"8d64ba57-e520-5f4a-b6f3-873d5e73c9db"],
+Cell[471566, 9142, 1390, 22, 25, "Output",ExpressionUUID->"3b28497e-c26c-1848-a621-1942ceaeda28"],
+Cell[472959, 9166, 1521, 27, 25, "Output",ExpressionUUID->"528a4879-8045-934e-986f-b5d21507c369"],
+Cell[474483, 9195, 1411, 23, 25, "Output",ExpressionUUID->"33e4acbe-51ef-c64a-ac59-b3932337e29b"],
+Cell[475897, 9220, 40888, 729, 192, "Output",ExpressionUUID->"92e02fa8-31a9-0e44-9de5-3002dd0afb4a"],
+Cell[516788, 9951, 1374, 21, 25, "Output",ExpressionUUID->"dc34e90c-b907-9243-a3e5-5c5acb9097c5"],
+Cell[518165, 9974, 1355, 20, 25, "Output",ExpressionUUID->"b51a641a-ba51-5e44-ac75-af293e67ddb7"],
+Cell[519523, 9996, 1347, 20, 25, "Output",ExpressionUUID->"8b0a0407-60f2-ac49-9684-401afbc07d4e"],
+Cell[520873, 10018, 1369, 21, 25, "Output",ExpressionUUID->"aa9adc17-81e4-9048-bf36-a23aefcd0a1b"],
+Cell[522245, 10041, 1416, 23, 25, "Output",ExpressionUUID->"7f006631-315d-eb4b-9d97-38bf0cdc79b8"],
+Cell[523664, 10066, 1387, 22, 25, "Output",ExpressionUUID->"2a4aa4b0-617d-7045-95ab-2b80690d4af2"],
+Cell[525054, 10090, 1435, 24, 25, "Output",ExpressionUUID->"c4903ac4-db1e-c046-9eef-e193891d23fa"]
 }, Open  ]],
-Cell[498139, 9486, 152, 3, 22, "Input",ExpressionUUID->"6af2daa0-99ec-d046-b367-e81b634884cd"],
-Cell[498294, 9491, 154, 3, 22, "Input",ExpressionUUID->"a6bfbaf6-dc10-6043-b97c-436364275e1a"]
+Cell[526504, 10117, 152, 3, 22, "Input",ExpressionUUID->"6af2daa0-99ec-d046-b367-e81b634884cd"],
+Cell[526659, 10122, 154, 3, 22, "Input",ExpressionUUID->"a6bfbaf6-dc10-6043-b97c-436364275e1a"]
 }, Open  ]]
 }, Open  ]]
 }, Open  ]]
